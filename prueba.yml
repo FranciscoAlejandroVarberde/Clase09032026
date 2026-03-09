@@ -6,6 +6,8 @@
 # String
 code: asdasd
 
+#String 
+
 #int
 ages: 132132
 
@@ -13,6 +15,7 @@ ages: 132132
 price: 13.2 
 
 # List
+
 # Type 1
 edades: [1,2,3,4,5,6,7]
 # Type 2
@@ -31,3 +34,9 @@ People:
   - name: facundo
     age: 25
 
+# MULTI LINE
+text: | 
+  this is a comand for multi line 
+  in yaml
+
+text2: this is another line
