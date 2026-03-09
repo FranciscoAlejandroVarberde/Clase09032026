@@ -1,0 +1,32 @@
+# Hacer comentarios
+# -----------------
+# Tipos de datos
+
+# String
+code: asdasd
+
+#int
+ages: 132132
+
+# float
+price: 13.2 
+
+# List
+# Type 1
+edades: [1,2,3,4,5,6,7]
+# Type 2
+age:
+  - asdasd
+  - adsadas
+
+components:
+  - compt1: dasdas
+  - compt2: sqweqwe
+
+# Dicc
+People:
+  - name: Francisco
+    age: 33
+  - name: facundo
+    age: 25
+
